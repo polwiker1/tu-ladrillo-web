@@ -1,0 +1,8 @@
+{
+  "name": "Tu Ladrillo Web",
+  "description": "A high-end real estate platform with Web3 integration and AI-powered property advisory, enabling seamless property discovery and tokenized utility management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
